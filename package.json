@@ -1,0 +1,10 @@
+{
+  "name": "pi-image-gen",
+  "version": "0.1.0",
+  "description": "Image generation backends for pi: Codex (built-in gpt-image-2), Antigravity (agy headless), and Grok (grok headless). Scans for available backends, asks the user which to use (cached in-session), and dispatches — with hard/soft failure handling.",
+  "keywords": ["pi-package"],
+  "license": "MIT",
+  "pi": {
+    "skills": ["./skills"]
+  }
+}
